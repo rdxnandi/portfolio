@@ -1,16 +1,60 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and interactive personal portfolio website showcasing my skills, projects, experience, and journey as a self-taught Software Developer.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About Me
 
-## React Compiler
+I'm a self-taught Software Developer passionate about building scalable, secure, and user-centric web applications.
+I enjoy turning ideas into functional, modern, and responsive digital experiences while continuously learning new technologies and improving my problem-solving skills.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Tailwind CSS
+- Next.js
+
+### Backend
+
+- Node.js
+- Express.js
+- Django
+- Python
+- Go
+
+### Database
+
+- MongoDB
+- MySQL
+- Redis
+
+### Tools & Technologies
+
+- Git
+- GitHub
+- Docker
+- Jest
+- REST APIs
+- JWT
+- Appwrite
+
+## Features
+
+- Responsive design
+- Modern and minimal UI
+- Smooth scrolling
+- Interactive animations
+- Project showcase
+- Technology stack showcase
+- About section
+- Contact section
+- Mobile-friendly navigation
+- Performance-focused design
+
+## Featured Projects
