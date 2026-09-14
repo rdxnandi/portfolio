@@ -24,14 +24,14 @@ export default function Card({
 
         {/* Card body */}
         <div className="bg-[#212121] p-3 sm:p-4 lg:p-6 rounded-xl w-full h-full overflow-hidden relative flex flex-col items-center justify-center text-center">
-          <h1 className="mb:4 sm:mb-6 lg:mb-8 font-bold tracking-widest text-base sm:text-lg lg:text-xl text-white">
+          <h1 className="mb-5 sm:mb-6 lg:mb-8 font-bold tracking-widest text-base sm:text-lg lg:text-xl text-white">
             {title}
           </h1>
           <div className="flex flex-col gap-2 sm:gap-4 lg:gap-6 w-full min-h-0">
             <p className="tracking-wider text-white text-xs sm:text-sm lg:text-base overflow-y-auto flex-1 min-h-0 pr-1 scrollbar-thumb-[#f5c527]/60 scrollbar-track-transparent">
               {description}
             </p>
-            <div className="flex flex-wrap gap-1.5 sm:gap-2 lg:gap-3">
+            <div className="flex flex-wrap justify-center gap-1.5 sm:gap-2 lg:gap-3">
               {technologies.map((technology, index) => (
                 <p
                   key={index}

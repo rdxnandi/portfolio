@@ -1,9 +1,9 @@
+import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { SplitText } from "gsap/all";
 
 import { Background } from "..";
-import { useRef } from "react";
 
 export default function Hero() {
   const nameRef = useRef();

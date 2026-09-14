@@ -86,8 +86,8 @@ const JobPortal = () => {
                   className="absolute left-1/2 -translate-x-1/2 -top-3 sm:-top-3.5 w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#faf9f6] border-2 border-[#212121]"
                 />
                 <img
-                  src="/images/landing_page.png"
-                  alt="E-commerce Site"
+                  src="/images/jobportal_site.png"
+                  alt="Job Portal Site"
                   className="w-full rounded-lg border border-[#212121]/15"
                 />
                 <div

@@ -1,9 +1,9 @@
+import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import Background from "./Background";
 import gsap from "gsap";
 import { SplitText } from "gsap/all";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useRef } from "react";
 
 gsap.registerPlugin(ScrollTrigger);
 

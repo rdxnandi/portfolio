@@ -4,45 +4,48 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="min-h-screen lg:h-screen flex flex-col justify-between relative bg-[#212121] sm:py-0"
+      className="min-h-screen flex flex-col relative bg-[#212121] overflow-hidden"
     >
-      <ThreeDText className="font-bold text-white absolute text-4xl sm:text-6xl md:text-7xl lg:text-9xl px-5 sm:px-8 lg:px-20 pt-6 sm:pt-10">
+      <ThreeDText className="font-bold text-white absolute text-5xl sm:text-6xl md:text-7xl lg:text-9xl px-5 sm:px-8 lg:px-20 pt-6 sm:pt-10">
         Projects
       </ThreeDText>
 
-      <div className="w-full flex-1 flex flex-col justify-end">
-        <HoverCircle
-          className="border-t border-white text-white"
-          to="/projects/task-manager"
-        >
-          <h1 className="text-xl xs:text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
-            Task Manager App
-          </h1>
-        </HoverCircle>
-        <HoverCircle
-          className="border-t border-white text-white"
-          to="/projects/job_portal"
-        >
-          <h1 className="text-xl xs:text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
-            Job Portal
-          </h1>
-        </HoverCircle>
-        <HoverCircle
-          className="border-t border-white text-white"
-          to="/projects/e-commerce"
-        >
-          <h1 className="text-xl xs:text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
-            E-commerce Site
-          </h1>
-        </HoverCircle>
-        <HoverCircle
-          className="border-t border-white text-white"
-          to="/projects/travel"
-        >
-          <h1 className="text-xl xs:text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
-            Travel Site
-          </h1>
-        </HoverCircle>
+      <div className="w-full flex flex-col mt-8 sm:mt-12 lg:mt-auto">
+        {[
+          {
+            to: "/projects/task-manager",
+            title: "Task Manager App",
+          },
+          {
+            to: "/projects/job_portal",
+            title: "Job Portal",
+          },
+          {
+            to: "/projects/e-commerce",
+            title: "E-commerce Site",
+          },
+          {
+            to: "/projects/travel",
+            title: "Travel Site",
+          },
+        ].map((project) => (
+          <HoverCircle
+            key={project.to}
+            className="border-t border-white text-white relative"
+            to={project.to}
+            style={{ "--accent": project.accent }}
+          >
+            <div
+              className="absolute left-0 top-0 bottom-0 w-0.75"
+              style={{ background: "var(--accent)" }}
+            />
+            <div className="flex flex-col gap-1 px-4 sm:px-6">
+              <h1 className="text-lg xs:text-xl sm:text-3xl md:text-4xl lg:text-5xl sm:text-left">
+                {project.title}
+              </h1>
+            </div>
+          </HoverCircle>
+        ))}
       </div>
     </section>
   );

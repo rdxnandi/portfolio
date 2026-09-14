@@ -28,11 +28,11 @@ export default function Skills() {
 
   return (
     <section id="skills" className="min-h-screen flex flex-col">
-      <ThreeDText className="text-4xl sm:text-6xl md:text-7xl lg:text-9xl font-bold text-[#212121] text-center sm:text-right px-5 sm:px-8 lg:px-20 pt-6 sm:pt-10">
+      <ThreeDText className="text-5xl sm:text-6xl md:text-7xl lg:text-9xl font-bold text-[#212121] text-center sm:text-right px-5 sm:px-8 lg:px-20 pt-6 sm:pt-10">
         Skills
       </ThreeDText>
 
-      <div className="flex-1 w-full h-95 sm:h-110 md:h-125 lg:h-150 flex flex-col justify-end">
+      <div className="flex-1 w-full h-95 sm:h-110 md:h-125 lg:h-150 flex flex-col items-center justify-center">
         <div className="w-full px-5 sm:px-8">
           <div className="relative w-full h-95 sm:h-110 md:h-125 lg:h-150 flex items-center justify-center">
             {skills.map((skill, index) => (
