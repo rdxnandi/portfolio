@@ -1,9 +1,9 @@
-const TaskManager = () => {
-  const stack = [
-    { label: "React", role: "Frontend" },
-    { label: "Tailwind CSS", role: "Styling" },
-  ];
+const stack = [
+  { label: "React", role: "Frontend" },
+  { label: "Tailwind CSS", role: "Styling" },
+];
 
+const TaskManager = () => {
   return (
     <div className="min-h-screen w-full bg-[#f1eddd] text-[#212121] flex items-center justify-center px-6 sm:px-8 py-16 sm:py-20">
       <div className="w-full max-w-4xl">

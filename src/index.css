@@ -9,3 +9,11 @@
   --font-titan-one: "Titan One", sans-serif;
   --font-lora: "Lora", serif;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}

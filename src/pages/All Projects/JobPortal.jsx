@@ -1,10 +1,10 @@
-const JobPortal = () => {
-  const stack = [
-    { label: "Django", role: "Backend" },
-    { label: "HTML", role: "Structure" },
-    { label: "CSS", role: "Styling" },
-  ];
+const stack = [
+  { label: "Django", role: "Backend" },
+  { label: "HTML", role: "Structure" },
+  { label: "CSS", role: "Styling" },
+];
 
+const JobPortal = () => {
   return (
     <div className="min-h-screen w-full bg-[#f1eddd] text-[#212121] flex items-center justify-center px-6 sm:px-8 py-16 sm:py-20">
       <div className="w-full max-w-4xl">

@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 
-import { Logo } from "..";
-import { menuItems, socialItems } from "../../../constants";
+import { Logo } from ".";
+import { menuItems, socialItems } from "../../constants";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -127,18 +127,18 @@ export default function Header() {
           showHeader ? "translate-y-0" : "-translate-y-full"
         } ${
           scrolled && !isOpen
-            ? "bg-[#EDEAE0]/90 backdrop-blur-sm border-b border-[#14201F]/10"
+            ? "bg-transparent border-b border-transparent"
             : "border-b border-transparent"
         } ${isOpen ? "text-[#EDEAE0]!" : ""}`}
       >
-        <Logo />
+        <Logo isOpen={isOpen} />
 
         <button
           type="button"
           onClick={toggleMenu}
           aria-expanded={isOpen}
           aria-label={isOpen ? "Close index" : "Open index"}
-          className={`relative z-50 flex items-center gap-2.5 rounded-full px-3.5 py-2 text-sm sm:text-base lg:text-lg font-bold transition-colors duration-300 hover:bg-[#f5c527] text-[#212121] border-2 border-[#212121] focus:outline-none ${isOpen ? "text-[#f3f3f3] border-[#f3f3f3] hover:text-[#212121]" : ""}`}
+          className={`relative z-50 flex items-center gap-2.5 rounded-full px-3.5 py-2 text-sm sm:text-base lg:text-lg font-bold transition-colors duration-300 hover:bg-[#f5c527] text-[#212121] border-2 border-[#212121] focus:outline-none cursor-pointer ${isOpen ? "text-[#f3f3f3] border-[#f3f3f3] hover:text-[#212121]" : ""}`}
         >
           {isOpen ? "Close" : "Menu"}
         </button>
@@ -150,8 +150,8 @@ export default function Header() {
         className="fixed inset-0 z-30 overflow-y-auto bg-[#212121]"
         aria-hidden={!isOpen}
       >
-        <div className="mx-auto flex min-h-full w-full max-w-6xl flex-col justify-between px-5 pb-10 pt-28 sm:px-8 sm:pt-32">
-          <nav className="flex flex-col">
+        <div className="flex min-h-full w-full max-w-6xl flex-col justify-between px-5 pb-10 pt-28 sm:px-4 sm:pt-32">
+          <nav className="flex flex-col space-y-3 sm:space-y-4 lg:space-y-6">
             {menuItems.map((item, index) => (
               <a
                 key={item.label}
@@ -170,20 +170,18 @@ export default function Header() {
 
           <div
             ref={contactRef}
-            className="mt-10 flex flex-col gap-6 sm:mt-14 sm:flex-row sm:items-end sm:justify-between"
+            className="flex flex-row flex-wrap lg:flex-col gap-4 sm:gap-5 lg:gap-6 justify-center lg:absolute lg:bottom-25 lg:right-10"
           >
-            <div className="flex flex-col gap-2 sm:items-end">
-              {socialItems.map((item) => (
-                <a
-                  key={item.label}
-                  href={item.href}
-                  tabIndex={isOpen ? 0 : -1}
-                  className="text-white font-spacial-gothic tracking-wider text-base sm:text-lg lg:text-2xl relative w-fit after:absolute after:w-0 after:h-0.5 after:bg-white after:bottom-0 after:right-0 after:transition-all after:duration-200 hover:after:w-full hover:after:left-0 focus:outline-none"
-                >
-                  {item.label}
-                </a>
-              ))}
-            </div>
+            {socialItems.map((item) => (
+              <a
+                key={item.label}
+                href={item.href}
+                tabIndex={isOpen ? 0 : -1}
+                className="text-white font-spacial-gothic tracking-wider text-base sm:text-lg lg:text-2xl relative w-fit after:absolute after:w-0 after:h-0.5 after:bg-white after:bottom-0 after:right-0 after:transition-all after:duration-200 hover:after:w-full hover:after:left-0 focus:outline-none"
+              >
+                {item.label}
+              </a>
+            ))}
           </div>
         </div>
       </div>

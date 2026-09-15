@@ -1,7 +1,7 @@
 import { useState } from "react";
 
-import { Card, ThreeDText } from "..";
-import { skills } from "../../../constants";
+import { Card, ThreeDText } from ".";
+import { skills } from "../../constants";
 
 export default function Skills() {
   const [activeIndex, setActiveIndex] = useState(0);

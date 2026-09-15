@@ -1,16 +1,16 @@
-const Ecommerce = () => {
-  const stack = [
-    { label: "React", role: "Frontend" },
-    { label: "Tailwind CSS", role: "Styling" },
-    {
-      label: "Appwrite",
-      role: "Backend & Baas",
-    },
-    { label: "Redux", role: "State Management" },
-    { label: "React Hook Form", role: "Form Management" },
-    { label: "React Router DOM", role: "Routing" },
-  ];
+const stack = [
+  { label: "React", role: "Frontend" },
+  { label: "Tailwind CSS", role: "Styling" },
+  {
+    label: "Appwrite",
+    role: "Backend & Baas",
+  },
+  { label: "Redux", role: "State Management" },
+  { label: "React Hook Form", role: "Form Management" },
+  { label: "React Router DOM", role: "Routing" },
+];
 
+const Ecommerce = () => {
   return (
     <div className="min-h-screen w-full bg-[#f1eddd] text-[#212121] flex items-center justify-center px-6 sm:px-8 py-16 sm:py-20">
       <div className="w-full max-w-4xl">

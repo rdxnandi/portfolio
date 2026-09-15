@@ -2,7 +2,7 @@ import { useLayoutEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-import { ThreeDText } from "..";
+import { ThreeDText } from ".";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -49,7 +49,7 @@ export default function About() {
           </ThreeDText>
         </div>
 
-        <div className="w-full sm:absolute sm:left-[36%] sm:top-[20%] sm:max-w-md md:left-[40%] lg:top-[15%] lg:max-w-3xl py-0 sm:p-7 lg:py-10">
+        <div className="w-full sm:absolute sm:left-[36%] sm:top-[10%] sm:max-w-md md:left-[40%] lg:top-[15%] lg:max-w-3xl py-0 sm:p-7 lg:py-10">
           <p className="px-0 sm:px-4 lg:px-6 text-base sm:text-lg lg:text-xl leading-7 sm:leading-8 lg:leading-10 text-white/50 text-center sm:text-left tracking-wider">
             I’m a self-taught software developer passionate about building
             clean, efficient, and user-friendly web applications. My journey

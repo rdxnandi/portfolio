@@ -1,10 +1,10 @@
-const Travel = () => {
-  const stack = [
-    { label: "HTML", role: "Structure" },
-    { label: "CSS", role: "Styling & Responsiveness" },
-    { label: "JavaScript", role: "Interactivity & Animations" },
-  ];
+const stack = [
+  { label: "HTML", role: "Structure" },
+  { label: "CSS", role: "Styling & Responsiveness" },
+  { label: "JavaScript", role: "Interactivity & Animations" },
+];
 
+const Travel = () => {
   return (
     <div className="min-h-screen w-full bg-[#f1eddd] text-[#212121] flex items-center justify-center px-6 sm:px-8 py-16 sm:py-20">
       <div className="w-full max-w-4xl">

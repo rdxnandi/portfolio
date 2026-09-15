@@ -13,12 +13,12 @@ export default function Card({
     >
       <div className="relative h-full w-full">
         {/* Badge / icon */}
-        <div className="absolute bg-[#212121] text-white rounded-full flex items-center justify-center z-10 w-14 h-14 -top-6 -left-6 border-4 sm:w-16 sm:h-16 sm:-top-7 sm:-left-7 sm:border-[6px] lg:w-25 lg:h-25 lg:-top-9 lg:-left-9 lg:border-8 border-[#f5c527]">
+        <div className="absolute bg-[#212121] text-white rounded-full flex items-center justify-center z-10 w-14 h-14 -top-6 -left-6 border-4 sm:w-16 sm:h-16 sm:-top-7 sm:-left-7 sm:border-[6px] lg:w-25 lg:h-25 lg:-top-9 lg:-left-9 lg:border-8 border-transparent">
           <img
             src={image}
             alt={title}
             style={{ filter: "invert(1) brightness(2)" }}
-            className="w-4.5 sm:w-5.5 lg:w-7.5"
+            className="w-4.5 sm:w-5.5 lg:w-9"
           />
         </div>
 

@@ -1,5 +1,5 @@
-import { menuItems } from "../../../constants";
-import hello from "../../assets/hello.png";
+import { menuItems } from "../../constants";
+import hello from "/images/hello.png";
 
 export default function Footer() {
   const openScope = "{",
