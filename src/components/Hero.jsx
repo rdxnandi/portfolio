@@ -58,18 +58,22 @@ export default function Hero() {
             className="split max-w-xs xs:max-w-sm sm:max-w-2xl md:max-w-3xl lg:max-w-5xl"
             style={{ opacity: 0 }}
           >
-            <p className="mb-1 text-2xl text-[#212121] sm:text-3xl">
+            <p
+              className="mb-1 text-2xl text-[#212121] sm:text-3xl text-left"
+              style={{ fontFamily: "'Kalam', 'Comic Sans MS', cursive" }}
+            >
               Hello, I&rsquo;m
             </p>
 
-            <h1 className="font-bold leading-tight text-[#212121] text-4xl sm:text-6xl lg:text-9xl">
+            <h1 className="leading-tight text-[#212121] text-4xl sm:text-6xl lg:text-9xl font-titan-one">
               Riktam Nandi
             </h1>
           </div>
 
           <p
             ref={paraRef}
-            className="lg:mt-8 max-w-md text-base leading-relaxed text-[#212121]/70 sm:max-w-lg sm:text-lg"
+            className="max-w-md text-base leading-relaxed text-[#212121]/70 sm:max-w-3xl sm:text-lg"
+            style={{ fontFamily: "'Kalam', 'Comic Sans MS', cursive" }}
           >
             Passionate Software Developer building fast, scalable, and
             user-centric web applications using modern technologies, clean

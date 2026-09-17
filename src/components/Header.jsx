@@ -138,7 +138,8 @@ export default function Header() {
           onClick={toggleMenu}
           aria-expanded={isOpen}
           aria-label={isOpen ? "Close index" : "Open index"}
-          className={`relative z-50 flex items-center gap-2.5 rounded-full px-3.5 py-2 text-sm sm:text-base lg:text-lg font-bold transition-colors duration-300 hover:bg-[#f5c527] text-[#212121] border-2 border-[#212121] focus:outline-none cursor-pointer ${isOpen ? "text-[#f3f3f3] border-[#f3f3f3] hover:text-[#212121]" : ""}`}
+          className={`relative z-50 flex items-center gap-2.5 rounded-full px-3.5 py-2 text-sm sm:text-base lg:text-lg font-bold transition-colors duration-300 hover:bg-[#f5c527] text-[#212121] border-2 border-[#212121] bg-white focus:outline-none cursor-pointer tracking-wider ${isOpen ? "border-[#f3f3f3] hover:text-[#212121]" : ""}`}
+          style={{ fontFamily: "'Kalam', 'Comic Sans MS', cursive" }}
         >
           {isOpen ? "Close" : "Menu"}
         </button>
@@ -161,7 +162,7 @@ export default function Header() {
                 tabIndex={isOpen ? 0 : -1}
                 className="flex items-center py-1.5 sm:py-2 lg:py-3 px-3 sm:px-4 lg:px-6 focus:outline-none"
               >
-                <span className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-extrabold relative z-10 font-spacial-gothic text-white tracking-wider text-center">
+                <span className="text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-extrabold relative z-10 font-titan-one text-white tracking-wider text-center">
                   {item.label}
                 </span>
               </a>
@@ -178,6 +179,7 @@ export default function Header() {
                 href={item.href}
                 tabIndex={isOpen ? 0 : -1}
                 className="text-white font-spacial-gothic tracking-wider text-base sm:text-lg lg:text-2xl relative w-fit after:absolute after:w-0 after:h-0.5 after:bg-white after:bottom-0 after:right-0 after:transition-all after:duration-200 hover:after:w-full hover:after:left-0 focus:outline-none"
+                style={{ fontFamily: "'Kalam', 'Comic Sans MS', cursive" }}
               >
                 {item.label}
               </a>
