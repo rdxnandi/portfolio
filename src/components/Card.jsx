@@ -1,3 +1,5 @@
+import { Ellipsis } from "lucide-react";
+
 export default function Card({ title, image, description, technologies }) {
   return (
     <div
@@ -28,7 +30,7 @@ export default function Card({ title, image, description, technologies }) {
       <p className="text-sm leading-relaxed">{description}</p>
 
       <div className="flex flex-wrap mt-7 gap-1.5 sm:gap-2 lg:gap-3">
-        {technologies.map((technology, index) => (
+        {technologies.slice(0, 5).map((technology, index) => (
           <p
             key={index}
             className="border border-[#212121] rounded-md text-[#212121] px-1.5 py-0.5 text-[10px] sm:px-2 sm:py-1 sm:text-xs lg:px-3 lg:py-2 lg:text-sm"
@@ -36,6 +38,11 @@ export default function Card({ title, image, description, technologies }) {
             {technology}
           </p>
         ))}
+        {technologies.length > 5 && (
+          <p className="border border-[#212121] rounded-md text-[#212121] px-2 py-0.5 text-[10px] sm:px-2 sm:py-1 sm:text-xs lg:px-4 lg:py-2 lg:text-sm flex items-center">
+            <Ellipsis size={10} />
+          </p>
+        )}
       </div>
     </div>
   );

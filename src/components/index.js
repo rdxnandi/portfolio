@@ -12,6 +12,7 @@ import ThreeDText from "./ThreeDText";
 import Logo from "./Logo";
 import Card from "./Card";
 import HoverCircle from "./HoverCircle";
+import InputField from "./InputField";
 
 export {
   Background,
@@ -27,4 +28,5 @@ export {
   Logo,
   Card,
   HoverCircle,
+  InputField,
 };

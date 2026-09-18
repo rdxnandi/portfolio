@@ -1,7 +1,14 @@
-import { useState } from "react";
-// import { Mail, Phone, MapPin, Send, Instagram, Twitter } from "lucide-react";
+import React, { useState } from "react";
+import { Mail, Phone, MapPin, Send } from "lucide-react";
 
-export default function DoodleContactPage({
+/* ------------------------------------------------------------------ */
+/*  DoodleContactPage                                                  */
+/*  Hand-drawn, sketchbook-style contact page. Sits ABOVE the footer   */
+/*  in stacking order (z-10) with an opaque background so it covers    */
+/*  the fixed footer while scrolling — and a bottom margin exactly the */
+/*  footer's height, so scrolling into that margin reveals it.         */
+/* ------------------------------------------------------------------ */
+function DoodleContactPage({
   heading = "Say Hello!",
   subheading = "Got an idea, a question, or just want to doodle together? Drop a note below.",
   email = "hello@example.com",
@@ -25,7 +32,7 @@ export default function DoodleContactPage({
 
   return (
     <div
-      className="min-h-screen w-full px-4 py-12 md:py-20"
+      className="relative z-10 min-h-screen w-full px-4 py-12 md:py-20 mb-64 sm:mb-72 lg:mb-80"
       style={{
         fontFamily: "'Kalam', 'Comic Sans MS', cursive",
         background:
@@ -98,28 +105,20 @@ export default function DoodleContactPage({
 
             <ul className="space-y-4 text-sm">
               <li className="flex items-center gap-3">
-                {/* <IconBadge Icon={Mail} bg="#FFD6D6" /> */}
+                <IconBadge Icon={Mail} bg="#FFD6D6" />
                 <span>{email}</span>
               </li>
               <li className="flex items-center gap-3">
-                {/* <IconBadge Icon={Phone} bg="#C9F2D8" /> */}
+                <IconBadge Icon={Phone} bg="#C9F2D8" />
                 <span>{phone}</span>
               </li>
               <li className="flex items-center gap-3">
-                {/* <IconBadge Icon={MapPin} bg="#D6E4FF" /> */}
+                <IconBadge Icon={MapPin} bg="#D6E4FF" />
                 <span>{location}</span>
               </li>
             </ul>
 
-            <div className="flex gap-3 mt-6">
-              {/* <IconBadge
-                Icon={Instagram}
-                bg="#FDE9A0"
-                small
-                rotate="-rotate-6"
-              /> */}
-              {/* <IconBadge Icon={Twitter} bg="#FDE9A0" small rotate="rotate-6" /> */}
-            </div>
+            <div className="flex gap-3 mt-6"></div>
 
             {/* bottom scribble */}
             <svg
@@ -190,13 +189,56 @@ export default function DoodleContactPage({
                   }}
                 >
                   Send it off
-                  {/* <Send size={16} strokeWidth={2.5} /> */}
+                  <Send size={16} strokeWidth={2.5} />
                 </button>
               </form>
             )}
           </div>
         </div>
       </div>
+
+      {/* curly bottom edge — bleeds down into the reveal margin so the
+          page doesn't end in a hard straight line before the footer
+          shows through. Tighter, more frequent curls than a plain wave. */}
+      <svg
+        viewBox="0 0 1200 80"
+        preserveAspectRatio="none"
+        className="absolute left-0 -bottom-10 w-full h-20 pointer-events-none"
+      >
+        <path
+          d="M0,35 C25,10 50,60 75,35 S125,10 150,35 S200,60 225,35 S275,10 300,35 S350,60 375,35 S425,10 450,35 S500,60 525,35 S575,10 600,35 S650,60 675,35 S725,10 750,35 S800,60 825,35 S875,10 900,35 S950,60 975,35 S1025,10 1050,35 S1100,60 1125,35 S1175,10 1200,35 L1200,80 L0,80 Z"
+          fill="#FFFDF7"
+        />
+        <path
+          d="M0,35 C25,10 50,60 75,35 S125,10 150,35 S200,60 225,35 S275,10 300,35 S350,60 375,35 S425,10 450,35 S500,60 525,35 S575,10 600,35 S650,60 675,35 S725,10 750,35 S800,60 825,35 S875,10 900,35 S950,60 975,35 S1025,10 1050,35 S1100,60 1125,35 S1175,10 1200,35"
+          fill="none"
+          stroke="#2b2b2b"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+        />
+        {/* a couple of little spiral curls tucked into the wave for extra doodle flair */}
+        <path
+          d="M150,35 a 8 8 0 1 1 0.1 0"
+          fill="none"
+          stroke="#2b2b2b"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+        <path
+          d="M600,35 a 8 8 0 1 1 0.1 0"
+          fill="none"
+          stroke="#2b2b2b"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+        <path
+          d="M1050,35 a 8 8 0 1 1 0.1 0"
+          fill="none"
+          stroke="#2b2b2b"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+      </svg>
     </div>
   );
 }
@@ -247,3 +289,99 @@ function DoodleField({
     </label>
   );
 }
+
+/* ------------------------------------------------------------------ */
+/*  Footer                                                             */
+/*  Fixed to the viewport bottom, sent behind everything with -z-10.   */
+/*  It never moves — the page content above simply has a matching      */
+/*  amount of empty bottom margin, which is what reveals it.           */
+/* ------------------------------------------------------------------ */
+function Footer({
+  menuItems,
+  hello,
+  middle = (
+    <p className="whitespace-nowrap">©2026 Riktam. All rights reserved.</p>
+  ),
+}) {
+  return (
+    <footer className="w-full fixed bottom-0 left-0 -z-10 h-64 sm:h-72 lg:h-80 bg-[#212121] text-[#F1ECDF] border-t border-white/10">
+      <div className="relative h-full flex items-end">
+        <div className="p-5 sm:p-6 lg:p-7 w-full">
+          <div className="grid grid-cols-1 sm:grid-cols-3 items-center sm:items-end gap-8 sm:gap-4">
+            <div className="flex flex-col items-center sm:items-start gap-2">
+              {menuItems.map((item, index) => (
+                <a
+                  key={index}
+                  href={item.href}
+                  className="font-semibold text-sm sm:text-base hover:text-[#f5c527] transition-colors duration-200"
+                >
+                  {item.label}
+                </a>
+              ))}
+            </div>
+
+            {/* middle section — pass different content per page via
+                the `middle` prop; defaults to the copyright line */}
+            <div className="text-xs sm:text-sm text-center justify-self-center order-first sm:order-none">
+              {middle}
+            </div>
+
+            <div aria-hidden="true" className="hidden sm:block" />
+          </div>
+        </div>
+
+        {/* decorative image — absolute positions against the `relative`
+            wrapper above, instead of jumping to the nearest positioned
+            ancestor (often <body>) */}
+        <img
+          className="hidden sm:block absolute bottom-0 right-8 lg:right-16 w-32 lg:w-44 h-auto pointer-events-none select-none"
+          src={hello}
+          alt=""
+        />
+      </div>
+    </footer>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/*  App                                                                */
+/*  Wires the two together. Order in the DOM doesn't matter since both */
+/*  are positioned elements, but keeping Contact first / Footer last   */
+/*  mirrors visual (top-to-bottom) order.                              */
+/* ------------------------------------------------------------------ */
+export default function App() {
+  const menuItems = [
+    { label: "Home", href: "#" },
+    { label: "About", href: "#" },
+    { label: "Work", href: "#" },
+    { label: "Contact", href: "#" },
+  ];
+
+  // Swap this for your own imported asset, e.g. `import hello from "./hello.png"`
+  const hello = "https://placehold.co/300x300/212121/f5c527?text=%E2%9C%8F";
+
+  // On the contact page, the footer's middle section shows contact
+  // details instead of the plain copyright line. Any other page that
+  // renders <Footer /> without a `middle` prop still gets the default
+  // copyright text.
+  const contactPageMiddle = (
+    <div className="space-y-0.5">
+      <p className="font-semibold">Let's build something together</p>
+      <a
+        href="mailto:hello@example.com"
+        className="hover:text-[#f5c527] transition-colors"
+      >
+        hello@example.com
+      </a>
+    </div>
+  );
+
+  return (
+    <>
+      <DoodleContactPage />
+      <Footer menuItems={menuItems} hello={hello} middle={contactPageMiddle} />
+    </>
+  );
+}
+
+export { DoodleContactPage, Footer };

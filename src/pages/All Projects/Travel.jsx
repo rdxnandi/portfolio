@@ -10,7 +10,7 @@ const Travel = () => {
       <div className="w-full max-w-4xl">
         {/* Back link */}
         <a
-          href="/#projects"
+          href="/"
           className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-widest uppercase text-[#212121]/60 hover:text-[#212121] transition-colors duration-200 mb-8 sm:mb-12 focus:outline-none focus-visible:right-2 focus-visible:ring-[#f5c527] rounded"
         >
           <span aria-hidden="true">←</span> All Projects
@@ -56,7 +56,8 @@ const Travel = () => {
             </div>
 
             <a
-              href="#"
+              href="https://travel-site-chi-ashen.vercel.app/"
+              target="_blank"
               className="group inline-flex border-2 border-[#212121] rounded-full px-6 sm:px-8 py-2.5 sm:py-3 items-center gap-3 mt-8 sm:mt-10 hover:bg-[#f5c527] transition-colors duration-300 focus:outline-none"
             >
               <span className="relative   font-bold text-sm sm:text-base tracking-wider group-hover:text-[#212121]">

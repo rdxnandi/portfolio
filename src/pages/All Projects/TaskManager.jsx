@@ -9,7 +9,7 @@ const TaskManager = () => {
       <div className="w-full max-w-4xl">
         {/* Back link */}
         <a
-          href="/#projects"
+          href="/"
           className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold tracking-widest uppercase text-[#212121]/60 hover:text-[#212121] transition-colors duration-200 mb-8 sm:mb-12 focus:outline-none focus-visible:right-2 focus-visible:ring-[#f5c527] rounded"
         >
           <span aria-hidden="true">←</span> All Projects

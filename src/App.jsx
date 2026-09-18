@@ -7,7 +7,8 @@ import TaskManager from "./pages/All Projects/TaskManager";
 import JobPortal from "./pages/All Projects/JobPortal";
 import Ecommerce from "./pages/All Projects/Ecommerce";
 import Travel from "./pages/All Projects/Travel";
-import Practice from "./components/Practice";
+// import Practice from "./components/Practice";
+import AppTwo from "./components/Practice";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -23,7 +24,7 @@ const App = () => {
           <Route path="/projects/travel" element={<Travel />} />
         </Routes>
       </div>
-      {/* <Practice /> */}
+      {/* <AppTwo /> */}
     </>
   );
 };
